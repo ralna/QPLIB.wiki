@@ -1,16 +1,23 @@
 <h1>QPLIB</h1>
 
-<p style="text-align:justify">
+<p align="justify">
 The <a href="http://qplib.zib.de/">QPlib2014</a> collection of quadratic programming test examples offers a realistic set of problems arising in many application areas. Two existing sources are the <a href="https://githun.com/ralna/CUTEst">CUTEst</a> and <a href="http://www.doc.ic.ac.uk/~im/">Maros and Meszaros (M&amp;M)</a> test sets that are currently availble in variants of the <a href="http://en.wikipedia.org/wiki/MPS_%28format%29">MPS</a> linear programming format. Our aim here is simply to provide all the CUTEst/M&amp;M QPs in <a href="http://www.numerical.rl.ac.uk/qplib/format.html">QPlib format</a>.
 
 <p>
-To download all of the examples in QPlib format,</p>
+To download all of the examples in QPlib format using svn,</p>
 
 <p>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span style="font-family:courier new">svn checkout --username anonymous <a href="http://ccpforge.cse.rl.ac.uk/svn/qplib/trunk">http://ccpforge.cse.rl.ac.uk/svn/qplib/trunk</a> ./qplib</span></p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span style="font-family:courier new">svn checkout --username anonymous <a href="https://github.com/ralna/QPLIB/trunk">https://github.com/ralna/QPLIB/trunk</a> ./qplib</span></p>
 
-<p>
+<p align="justify">
 (with a blank password). All the examples are available in the directory qplib as zipped files. Individual examples may also be obtained from a separate <a href="http://www.numerical.rl.ac.uk/qplib/qplib.shtml">web page</a>.</p>
 
 <p>
+Alternatively, for git users,
+</p>
+
+<p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span style="font-family:courier new">git clone <a href="https://github.com/ralna/QPLIB">https://github.com/ralna/QPLIB/</a> ./qplib</span></p>
+
+<p align="justify">
 The definitive collection of all examples including many of ours is available from the main QPLIB&nbsp;<a href="http://qplib.zib.de/">web page</a>.</p>
